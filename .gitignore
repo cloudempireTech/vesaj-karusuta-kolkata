@@ -1,0 +1,10 @@
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+gemini_video_issue.png
+wa_outreach_verified_success.png
+screenshots/
+research_dump.json
+fb_extra.json
+assets/videos/hero_raw.mp4

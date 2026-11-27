@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="26" fill="#14532D"/>
+  <circle cx="60" cy="60" r="46" fill="none" stroke="#D97706" stroke-width="3"/>
+  <polygon points="60,8 66,16 60,24 54,16" fill="#7F1D1D" stroke="#FDE68A" stroke-width="1"/>
+  <text x="60" y="68" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="38" fill="#FFFDF9">VK</text>
+  <text x="60" y="88" text-anchor="middle" font-family="Georgia, serif" font-size="7.5" letter-spacing="1.4" fill="#FDE68A">VESAJ KARUSUTA</text>
+</svg>
